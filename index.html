@@ -7,7 +7,7 @@
 
     <meta name="author" content="Siqi Shang">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=4">
   </head>
 
   <body>
@@ -36,6 +36,7 @@
                   Previously, I received my Master's degree in computer science from <a href="https://www.columbia.edu/">Columbia University</a>, where I worked in the <a href="http://roam.me.columbia.edu/">Robotic Manipulation and Mobility (ROAM) Lab</a> with Professor <a href="https://www.engineering.columbia.edu/faculty/matei-ciocarlie">Matei Ciocarlie</a>. Before that, I earned my Bachelor's degree in computer science at <a href="https://www.cuhk.edu.hk/">CUHK</a>, where I worked closely with Professor <a href="https://www4.mae.cuhk.edu.hk/peoples/lau-darwin-tat-ming/">Darwin Lau</a> and Professor <a href="http://www.cse.cuhk.edu.hk/~shao/">Zili Shao</a>.
                 </p>
                 <p>
+                  <a href="#publications">Publications</a> &nbsp;/&nbsp;
                   <a href="https://scholar.google.com/citations?hl=en&amp;user=zznqeK0AAAAJ">Google Scholar</a> &nbsp;/&nbsp;
                   <a href="https://twitter.com/siqi_shang">Twitter</a>
                 </p>
@@ -51,7 +52,7 @@
             <tr>
               <td style="padding:16px 0;width:100%;vertical-align:middle">
                 <h2>News</h2>
-                <p><span class="date">2026-10</span> <a href="#davatar">DAVATaR</a> is accepted to CoRL 2026 (Spotlight)!</p>
+                <p><span class="date">2026-11</span> We presented <a href="#davatar">DAVATaR</a> as a spotlight at CoRL 2026.</p>
                 <p><span class="date">2026-06</span> We are organizing the Workshop on <a href="https://rl4il-icra.github.io/">RL in the Era of IL</a> at ICRA 2026!</p>
                 <p><span class="date">2026-05</span> Excited to be interning at Amazon Robotics' Innovation Lab this summer!</p>
                 <p><span class="date">2026-04</span> FORTE is featured on <a href="https://news.utexas.edu/2026/03/10/robot-hands-so-sensitive-they-can-grab-a-potato-chip/">UT Austin News</a> and <a href="https://www.instagram.com/reel/DW4vaeEAeVt/">UT Austin's Instagram</a>!</p>
@@ -70,12 +71,12 @@
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
               <td style="padding:16px 0;width:100%;vertical-align:middle">
-                <h2>Publications</h2>
+                <h2 id="publications">Publications and preprints</h2>
               </td>
             </tr>
           </tbody></table>
 
-          <table style="width:100%;border:0px;border-spacing:0px 12px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <table class="publications" style="width:100%;border:0px;border-spacing:0px 12px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
             <tr class="highlight" id="davatar">
               <td style="padding:12px 4px 12px 12px;width:208px;vertical-align:middle">
@@ -100,7 +101,53 @@
               </td>
             </tr>
 
-            <tr class="highlight">
+            <tr class="highlight" id="factorized-tactile">
+              <td style="padding:12px 4px 12px 12px;width:208px;vertical-align:middle">
+                <video class="thumb" autoplay loop muted playsinline preload="metadata" aria-label="Tactile alignment uses contact geometry, grasp-force regulation uses force distribution, and adversarial peg insertion uses all three tactile inputs.">
+                  <source src="images/factorized-tactile.mp4" type="video/mp4">
+                </video>
+              </td>
+              <td class="pub" style="padding:12px 12px 12px 4px;width:auto;vertical-align:middle">
+                <a href="https://arxiv.org/abs/2610.10510">
+                  <span class="papertitle">Factorized Tactile Representation and Control for Sim-to-Real Manipulation</span>
+                </a>
+                <br>
+                <strong>Siqi Shang</strong>, Bianca Aumann, Tye Brady, Joshua Migdal, Taskin Padir
+                <br>
+                <em>arXiv preprint</em>, 2026
+                <br>
+                Policies trained in simulation transfer zero-shot to real-robot alignment, grasp-force regulation, and peg insertion.
+                <br>
+                <a href="https://arxiv.org/abs/2610.10510">arXiv</a>
+              </td>
+            </tr>
+
+            <tr class="highlight" id="exp-force">
+              <td style="padding:12px 4px 12px 12px;width:208px;vertical-align:middle">
+                <video class="thumb" autoplay loop muted playsinline preload="metadata" aria-label="Exp-Force teaser opening with the robot's grasp-force question, followed by a side-by-side comparison and delicate-object grasps">
+                  <source src="images/exp-force.mp4?v=2" type="video/mp4">
+                </video>
+              </td>
+              <td class="pub" style="padding:12px 12px 12px 4px;width:auto;vertical-align:middle">
+                <a href="https://arxiv.org/abs/2603.08668">
+                  <span class="papertitle">Exp-Force: Experience-Conditioned Pre-Grasp Force Selection with Vision-Language Models</span>
+                </a>
+                <br>
+                <strong>Siqi Shang</strong><sup>*</sup>, Minchao Huang<sup>*</sup>, Bill Fan, Lillian Chin
+                <br>
+                <small>* Equal contribution.</small>
+                <br>
+                <em>arXiv preprint</em>, 2026
+                <br>
+                A vision-language model uses prior robot grasps to predict a suitable grasping force before contact.
+                <br>
+                <a href="https://expforcesubmission.github.io/Exp-Force-Website/">project page</a>
+                /
+                <a href="https://arxiv.org/abs/2603.08668">arXiv</a>
+              </td>
+            </tr>
+
+            <tr class="highlight" id="forte">
               <td style="padding:12px 4px 12px 12px;width:208px;vertical-align:middle">
                 <video class="thumb" autoplay loop muted playsinline preload="metadata">
                   <source src="images/forte.mp4" type="video/mp4">
@@ -124,23 +171,29 @@
                 <a href="https://doi.org/10.1109/LRA.2026.3662618">RA-L</a>
               </td>
             </tr>
-<!-- 
-            <tr class="highlight">
+
+            <tr id="orbit">
               <td style="padding:12px 4px 12px 12px;width:208px;vertical-align:middle">
-                <div class="thumb-placeholder">Exp-Force</div>
+                <video class="thumb" autoplay loop muted playsinline preload="metadata" aria-label="ORBIT demo showing the fingers change layout, pick up a small screw, and unscrew a jar lid">
+                  <source src="images/orbit.mp4?v=2" type="video/mp4">
+                </video>
               </td>
               <td class="pub" style="padding:12px 12px 12px 4px;width:auto;vertical-align:middle">
-                <a href="https://arxiv.org/abs/2603.08668">
-                  <span class="papertitle">Exp-Force: Experience-Conditioned Pre-Grasp Force Selection with Vision-Language Models</span>
+                <a href="https://arxiv.org/abs/2610.33241">
+                  <span class="papertitle">ORBIT: A Modular Multi-finger Robotic Hand Platform with Rotational Finger Reconfiguration</span>
                 </a>
                 <br>
-                Siqi Shang, M. Huang, B. Fan, Lillian Chin
+                Benito Ribadeneira, <strong>Siqi Shang</strong>, Lillian Chin
                 <br>
                 <em>arXiv preprint</em>, 2026
                 <br>
-                <a href="https://arxiv.org/abs/2603.08668">arXiv</a>
+                Independently repositionable fingers let the same hand test different layouts and perform tasks such as lid threading.
+                <br>
+                <a href="https://arxiv.org/abs/2610.33241">arXiv</a>
+                /
+                <a href="https://www.youtube.com/watch?v=zpsbDud820E">video</a>
               </td>
-            </tr> -->
+            </tr>
 
             <tr class="highlight">
               <td style="padding:12px 4px 12px 12px;width:208px;vertical-align:middle">
@@ -153,7 +206,7 @@
                 <br>
                 Jingxi Xu*, Runsheng Wang*, <strong>Siqi Shang</strong>*, Ava Chen, Lauren Winterbottom, To-Liang Hsu, Wenxi Chen, Khondoker Ahmed, Pedro Leandro La Rotta, Xinyue Zhu, Dawn M. Nilsen, Joel Stein, Matei Ciocarlie
                 <br>
-                <em>IEEE Robotics and Automation Letters (RA-L)</em>, 2024
+                <em>IEEE Robotics and Automation Letters (RA-L)</em>, 2025
                 <br>
                 <em>Presented at ICRA 2025</em>
                 <br>
@@ -184,7 +237,7 @@
               </td>
             </tr>
 
-            <tr class="highlight">
+            <tr class="highlight" id="sampling-based-exploration">
               <td style="padding:12px 4px 12px 12px;width:208px;vertical-align:middle">
                 <img class="thumb" src="images/banana_policy.gif" alt="Sampling-based Exploration">
               </td>
@@ -193,7 +246,7 @@
                   <span class="papertitle">Sampling-based Exploration for Reinforcement Learning of Dexterous Manipulation</span>
                 </a>
                 <br>
-                Gagan Khandate*, <strong>Siqi Shang</strong>*, Eric T. Chang, Tristan Luca Saidi, Johnson Adams, Matei Ciocarlie
+                Gagan Khandate*, <strong>Siqi Shang</strong>*, Eric T. Chang, Tristan Luca Saidi, Yang Liu, Seth Matthew Dennis, Johnson Adams, Matei Ciocarlie
                 <br>
                 <em>Robotics: Science and Systems (RSS)</em>, 2023
                 <br>

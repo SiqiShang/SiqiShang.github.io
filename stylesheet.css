@@ -2,7 +2,7 @@
   --link-color: #1a73e8;
   --link-hover: #dd6b20;
   --text-color: #1a1a1a;
-  --highlight: #eef6f6;
+  --selected-accent: #245e51;
 }
 
 html {
@@ -86,6 +86,15 @@ h2 {
   line-height: 1.5;
 }
 
+#publications,
+.publications tr[id] {
+  scroll-margin-top: 16px;
+}
+
+.publications tr:target > td {
+  background-color: #e6f0fc;
+}
+
 .papertitle {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 16px;
@@ -93,19 +102,24 @@ h2 {
   color: #000000;
 }
 
-/* Highlighted (first / co-first authored) papers */
-tr.highlight td {
-  background-color: var(--highlight);
-}
-
+/* Selected publications */
 tr.highlight td:first-child {
-  border-top-left-radius: 10px;
-  border-bottom-left-radius: 10px;
+  position: relative;
 }
 
-tr.highlight td:last-child {
-  border-top-right-radius: 10px;
-  border-bottom-right-radius: 10px;
+tr.highlight td:first-child::before {
+  position: absolute;
+  top: 12px;
+  left: 0;
+  width: 2px;
+  height: 32px;
+  border-radius: 1px;
+  background: var(--selected-accent);
+  content: "";
+}
+
+tr.highlight .papertitle {
+  font-weight: 500;
 }
 
 /* Profile photo: spins a half-turn on hover (direction chosen randomly in JS). */
@@ -117,21 +131,4 @@ tr.highlight td:last-child {
   width: 100%;
   max-width: 192px;
   border-radius: 8px;
-}
-
-.thumb-placeholder {
-  width: 100%;
-  max-width: 192px;
-  aspect-ratio: 1 / 1;
-  border-radius: 8px;
-  background: linear-gradient(135deg, #eef2f7, #d9e2ec);
-  color: #486581;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  font-size: 15px;
-  text-align: center;
-  padding: 8px;
-  box-sizing: border-box;
 }
